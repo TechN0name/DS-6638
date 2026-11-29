@@ -15,7 +15,7 @@ Teardown and modification of a **DS-6638** digital clock to run on a rechargeabl
 
 ## Disassembly
 1. Access the internals through the **front plastic panel**.
-2. Apply **isopropyl alcohol** along the edges to soften the adhesive.
+2. Remove the front plastic panel by applying medical **ethanol** alcohol and peeling it off gradually.
 3. Peel the front panel off gradually to avoid cracking or bending the plastic.
 
 ---
